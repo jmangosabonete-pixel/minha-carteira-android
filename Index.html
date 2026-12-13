@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha Carteira</title>
+<style>
+body{font-family:sans-serif;text-align:center;background:#111;color:white;padding:20px}
+.card{background:#222;padding:20px;border-radius:15px}
+button{padding:12px 20px;margin:5px;border:0;border-radius:10px;background:#00c853;color:white;font-size:16px}
+input{padding:12px;width:80%;border-radius:10px;border:0;margin:10px}
+</style>
+</head>
+<body>
+<h1>Minha Carteira</h1>
+<div class="card">
+<h2>Saldo: <span id="saldo">0</span> Kz</h2>
+<input id="valor" type="number" placeholder="Valor em Kz">
+<br>
+<button onclick="adicionar()">+ Adicionar</button>
+<button onclick="gastar()" style="background:#d50000">- Gastar</button>
+</div>
+<script>
+let saldo=0;
+function adicionar(){let v=Number(document.getElementById('valor').value);saldo+=v;document.getElementById('saldo').innerText=saldo;}
+function gastar(){let v=Number(document.getElementById('valor').value);saldo-=v;document.getElementById('saldo').innerText=saldo;}
+</script>
+</body>
+</html>
